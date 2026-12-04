@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Air Quality, Socioeconomic Conditions, and Respiratory Health Across U.S. Counties",
+  "description": "Draft descriptive county-level integration project combining 2023 EPA AQI summaries, 2019–2023 American Community Survey socioeconomic estimates, and December 2025 CDC PLACES adult asthma/COPD modeled prevalence. The December 4, 2026 repository snapshot does not yet demonstrate the final three-source workflow or final analysis.",
+  "url": "https://github.com/tergelm2/TJSR",
+  "identifier": "https://github.com/tergelm2/TJSR",
+  "creator": [
+    {"@type": "Person", "name": "Rex Li"},
+    {"@type": "Person", "name": "Tergel Myagmarsaikhan"},
+    {"@type": "Person", "name": "Jashan Takhar"},
+    {"@type": "Person", "name": "Samuel Kang"}
+  ],
+  "keywords": ["county FIPS", "air quality", "AQI", "ACS", "CDC PLACES", "asthma", "COPD", "poverty", "reproducibility"],
+  "spatialCoverage": {"@type": "Place", "name": "United States counties and county equivalents; observed coverage varies by source"},
+  "temporalCoverage": "2019/2025",
+  "isBasedOn": [
+    "https://aqs.epa.gov/aqsweb/airdata/download_files.html",
+    "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/",
+    "https://data.cdc.gov/d/swc5-untb"
+  ],
+  "distribution": [
+    {"@type": "DataDownload", "name": "Interim EPA-CDC county integrated dataset (not final three-source result)", "encodingFormat": "text/csv", "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/county_integrated.csv"},
+    {"@type": "DataDownload", "name": "Interim source coverage summary", "encodingFormat": "text/csv", "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/coverage_summary.csv"}
+  ],
+  "measurementTechnique": "County-level ecological integration via five-character FIPS keys; EPA annual AQI monitoring, ACS survey estimates, CDC PLACES modeled adult prevalence",
+  "usageInfo": "https://github.com/tergelm2/TJSR/blob/main/data/raw/acs_cdc/source_notes.md"
+}
