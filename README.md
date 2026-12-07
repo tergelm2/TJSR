@@ -7,7 +7,7 @@ Air Quality, Socioeconomic Conditions, and Respiratory Health Across U.S. Counti
 
 ## Contributors
 - Rex Li (GitHub: [@YalinLisys](https://github.com/YalinLisys)) — EPA source acquisition and source quality assessment; **[FINALIZE]** final tasks and links to contributions.
-- Tergel Myagmarsaikhan (GitHub: [@tergelm2](https://github.com/tergelm2)) — Census ACS and CDC PLACES acquisition and assessment; **[FINALIZE]** verified data retrieval and hashes.
+- Tergel Myagmarsaikhan (GitHub: [@tergelm2](https://github.com/tergelm2)) — Acquired and assessed the Census ACS and CDC PLACES data, automated the Box download for the ACS poverty table, and verified all four source files using SHA-256 checksums.
 - Jashan Takhar (GitHub: [@jashtakhar](https://github.com/jashtakhar)) — FIPS standardization, integration, analysis; **[FINALIZE]** all-source merge, final figures, and pipeline.
 - Samuel Kang (GitHub: [@smukng](https://github.com/smukng)) — reporting, data documentation, metadata, and reproducibility review; **[FINALIZE]** specific final contributions and commit links.
 
