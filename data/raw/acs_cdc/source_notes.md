@@ -23,4 +23,6 @@ The download had 5,916 rows, including two U.S. summary rows (`LocationID=59`). 
 
 ## Check the downloads
 
-Download the three Census `.dat` files listed in [sources.json](sources.json) into `data/raw/acs_cdc/`. The CDC download is already in that folder. From the repo root, run `python acs_cdc.py` with Python 3.11 or newer. The script checks the four SHA-256 hashes and prints the source quality results. [Quality check script](../../../acs_cdc.py)
+The B01003 and B19013 Census tables and the CDC file are in `data/raw/acs_cdc/`. The 118 MB B17001 poverty table is in the [shared Box folder](https://uofi.box.com/s/y2y474fxb6998k56hre7330mb0crco6o).
+
+From the repo root, run `python download_acs.py` with Python 3.11 or newer to download B17001 to `data/raw/acs_cdc/acsdt5y2023-b17001.dat` and verify its size and SHA-256. Then run `python acs_cdc.py` to check all four source files and print the quality results. [Download script](../../../download_acs.py) · [Quality check script](../../../acs_cdc.py)

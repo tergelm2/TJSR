@@ -12,14 +12,19 @@ ACS_MISSING = {-111111111, -222222222, -333333333, -555555555, -666666666, -8888
 CDC_FILENAME = "places_2025_age_adjusted_respiratory.csv"
 
 
+def verify_download(path, source):
+    if path.stat().st_size != source["bytes"]:
+        raise ValueError(f"Unexpected file size for {path.name}")
+    with path.open("rb") as file:
+        digest = file_digest(file, "sha256").hexdigest()
+    if digest != source["sha256"]:
+        raise ValueError(f"SHA-256 mismatch for {path.name}")
+
+
 def check_downloads():
     manifest = json.loads((RAW / "sources.json").read_text(encoding="utf-8"))
     for source in manifest["files"]:
-        path = RAW / source["filename"]
-        with path.open("rb") as file:
-            digest = file_digest(file, "sha256").hexdigest()
-        if digest != source["sha256"]:
-            raise ValueError(f"SHA-256 mismatch for {path.name}")
+        verify_download(RAW / source["filename"], source)
     print(f"Verified SHA-256 for {len(manifest['files'])} downloads.")
 
 
