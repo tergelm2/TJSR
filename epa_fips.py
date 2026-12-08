@@ -1,12 +1,3 @@
-"""Attach five-digit county FIPS codes to the 2023 EPA Annual AQI by County file.
-
-EPA publishes state and county names only. This script trims stray whitespace,
-looks each name up in the Census 2020 county list bundled with the `addfips`
-package, applies the hand-checked fixes in data/lookup/epa_fips_overrides.csv,
-and writes matched and unmatched rows to data/processed/.
-
-Run from the repo root:  python epa_fips.py
-"""
 import csv
 from pathlib import Path
 
@@ -17,7 +8,6 @@ EPA_ZIP = Path("data/raw/annual_aqi_by_county_2023.zip")
 OVERRIDES = Path("data/lookup/epa_fips_overrides.csv")
 OUT_DIR = Path("data/processed")
 
-# Rows that are not U.S. states, D.C., or Puerto Rico and so have no county FIPS.
 OUT_OF_SCOPE = {"Country Of Mexico", "Virgin Islands"}
 
 

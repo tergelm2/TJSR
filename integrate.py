@@ -1,16 +1,3 @@
-"""Join the EPA, CDC PLACES, and ACS county files on `county_fips` and report coverage.
-
-Inputs
-  data/processed/epa_aqi_2023_fips.csv          (from epa_fips.py)
-  data/raw/acs_cdc/places_2025_age_adjusted_respiratory.csv
-  data/raw/acs_cdc/acsdt5y2023-*.dat            (optional until the ACS files are in the repo)
-
-Outputs (data/processed/)
-  county_integrated.csv   one row per county_fips, outer join, with in_epa/in_cdc/in_acs flags
-  coverage_summary.csv    counts for each source and each overlap
-
-Run from the repo root after epa_fips.py:  python integrate.py
-"""
 import csv
 import re
 from pathlib import Path
@@ -53,7 +40,7 @@ def load_epa():
 
 def load_cdc():
     cdc = pd.read_csv(CDC_FILE, dtype={"locationid": str})
-    cdc = cdc[cdc["locationid"] != "59"]  # two U.S. total rows
+    cdc = cdc[cdc["locationid"] != "59"]
     wide = cdc.pivot(index="locationid", columns="measureid", values="data_value").reset_index()
     wide.columns.name = None
     wide = wide.rename(columns={"locationid": "county_fips", "CASTHMA": "asthma_pct", "COPD": "copd_pct"})
