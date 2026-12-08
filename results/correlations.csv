@@ -1,0 +1,13 @@
+sample,n,predictor,outcome,pearson_r,spearman_rho
+all counties,912,median_aqi,asthma_pct,-0.125,-0.13
+all counties,912,median_aqi,copd_pct,-0.055,-0.048
+all counties,912,median_household_income,asthma_pct,-0.455,-0.435
+all counties,912,median_household_income,copd_pct,-0.795,-0.823
+all counties,912,poverty_rate_pct,asthma_pct,0.319,0.301
+all counties,912,poverty_rate_pct,copd_pct,0.67,0.663
+AQI on 274+ days,750,median_aqi,asthma_pct,-0.141,-0.14
+AQI on 274+ days,750,median_aqi,copd_pct,-0.045,-0.024
+AQI on 274+ days,750,median_household_income,asthma_pct,-0.451,-0.428
+AQI on 274+ days,750,median_household_income,copd_pct,-0.799,-0.825
+AQI on 274+ days,750,poverty_rate_pct,asthma_pct,0.297,0.276
+AQI on 274+ days,750,poverty_rate_pct,copd_pct,0.658,0.65
