@@ -127,5 +127,6 @@
   "measurementTechnique": "County-level ecological aggregation; EPA annual AQI monitoring; ACS survey-based county estimates; CDC PLACES modeled adult prevalence; five-character county FIPS linkages",
   "usageInfo": "https://github.com/tergelm2/TJSR/blob/main/README.md",
   "conditionsOfAccess": "Public GitHub repository. The oversized ACS B17001 input is retrieved from the linked external Box share with a SHA-256-verified script.",
-  "creditText": "EPA AirData, U.S. Census Bureau ACS, and CDC PLACES are credited as original data sources. Independently authored project code license awaits contributor approval."
+  "creditText": "EPA AirData, U.S. Census Bureau ACS, and CDC PLACES are credited as original data sources. Original project software is licensed under the MIT License.",
+  "license": "https://opensource.org/license/mit"
 }
