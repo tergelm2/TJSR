@@ -1,0 +1,27 @@
+dimension,check,result
+accuracy,median_aqi outside expected range,0
+accuracy,p90_aqi outside expected range,0
+accuracy,asthma_pct outside expected range,0
+accuracy,copd_pct outside expected range,0
+accuracy,poverty_rate_pct outside expected range,0
+accuracy,median_household_income outside expected range,0
+accuracy,population outside expected range,0
+accuracy,"max_aqi above 500 (kept, flagged)",8
+accuracy,below_poverty greater than poverty_universe,0
+consistency,EPA and CDC state disagree for matched counties,0
+consistency,EPA and CDC county names disagree for matched counties,2
+consistency,duplicate county_fips,0
+consistency,county_fips not five digits,0
+completeness,rows in integrated file,3230
+completeness,counties in EPA and CDC,912
+completeness,counties in all three sources,912
+completeness,EPA and CDC counties missing from ACS,0
+completeness,median_aqi missing in all-three counties,0
+completeness,asthma_pct missing in all-three counties,0
+completeness,copd_pct missing in all-three counties,0
+completeness,median_household_income missing in all-three counties,0
+completeness,poverty_rate_pct missing in all-three counties,0
+completeness,counties with AQI on fewer than 274 days,162
+timeliness,EPA AQI reference period,2023 calendar year
+timeliness,ACS reference period,2019-2023 five-year estimates
+timeliness,CDC PLACES reference period,"2023 BRFSS, December 2025 release"
