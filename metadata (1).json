@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Air Quality, Socioeconomic Conditions, and Respiratory Health Across U.S. Counties",
+  "description": "Final county-level research dataset joining 2023 EPA AQI by county, 2019–2023 American Community Survey population/income/poverty estimates, and CDC PLACES modeled adult asthma/COPD prevalence based on 2023 BRFSS. The complete outer join has 3230 county/county-equivalent identifiers and the documented complete-case analysis sample has 912 monitored counties. Associations are descriptive and not causal.",
+  "url": "https://github.com/tergelm2/TJSR",
+  "identifier": "https://github.com/tergelm2/TJSR",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Rex Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Tergel Myagmarsaikhan"
+    },
+    {
+      "@type": "Person",
+      "name": "Jashan Takhar"
+    },
+    {
+      "@type": "Person",
+      "name": "Samuel Kang"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "TJSR — IS 477 course project team"
+  },
+  "keywords": [
+    "county FIPS",
+    "AQI",
+    "air quality",
+    "American Community Survey",
+    "CDC PLACES",
+    "asthma",
+    "COPD",
+    "poverty",
+    "data integration",
+    "reproducibility"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "United States counties and county equivalents (geographic availability varies by source)"
+  },
+  "temporalCoverage": "2019/2025",
+  "dateModified": "2026-12-08",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Median AQI"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "AQI reporting days"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Adult asthma age-adjusted prevalence"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Adult COPD age-adjusted prevalence"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Median household income"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Poverty rate"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "County population"
+    }
+  ],
+  "isBasedOn": [
+    "https://aqs.epa.gov/aqsweb/airdata/download_files.html",
+    "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/",
+    "https://data.cdc.gov/d/swc5-untb"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Final three-source integrated county data",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/county_integrated.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Final complete-case analysis sample",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/analysis_sample.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "County coverage summary",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/coverage_summary.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Integrated quality assessment",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/data/processed/integrated_quality.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Summary statistics",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/results/summary_stats.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Correlations",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/results/correlations.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Analysis visualization",
+      "encodingFormat": "image/png",
+      "contentUrl": "https://github.com/tergelm2/TJSR/blob/main/results/scatter_aqi_income_poverty.png"
+    }
+  ],
+  "measurementTechnique": "County-level ecological aggregation; EPA annual AQI monitoring; ACS survey-based county estimates; CDC PLACES modeled adult prevalence; five-character county FIPS linkages",
+  "usageInfo": "https://github.com/tergelm2/TJSR/blob/main/README.md",
+  "conditionsOfAccess": "Public GitHub repository. The oversized ACS B17001 input is retrieved from the linked external Box share with a SHA-256-verified script.",
+  "creditText": "EPA AirData, U.S. Census Bureau ACS, and CDC PLACES are credited as original data sources. Independently authored project code license awaits contributor approval."
+}
